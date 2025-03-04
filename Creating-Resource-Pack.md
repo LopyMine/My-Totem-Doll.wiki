@@ -1,8 +1,8 @@
 It's all pretty simple here, especially if you've created resource packs before.
 
 ## What you can:
-1) Use any resource pack from the examples
-2) Create a new resource pack
+### 1) Use any resource pack from the examples
+### 2) Create a new resource pack
 
 ## Resource Pack Structure
 Each resource pack should have the following structure:
