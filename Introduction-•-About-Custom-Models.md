@@ -11,7 +11,7 @@
 ### 2) Create Resource Pack
 - Just a dummy resource pack.
 
-### 3) Apply created resource pack in game and try it on any totem
+### 3) Load resource pack & Try created model on any totem
 
 Well, let's try to make it:
 
