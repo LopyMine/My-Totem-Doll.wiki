@@ -4,7 +4,7 @@
 - [Introduction](https://github.com/LopyMine/My-Totem-Doll/wiki/Introduction-%E2%80%A2-About-Custom-Models)
 - [Creating Resource Pack](https://github.com/LopyMine/My-Totem-Doll/wiki/Creating-Resource-Pack)
 - [Creating Doll Model](https://github.com/LopyMine/My-Totem-Doll/wiki/Creating-Doll-Model)
-- [Testing in game](https://github.com/LopyMine/My-Totem-Doll/wiki/Testing-In-Game)
+- [Testing In game](https://github.com/LopyMine/My-Totem-Doll/wiki/Testing-In-Game)
 
 ### Examples
 - [Template Resource Pack](a)
