@@ -19,12 +19,12 @@ Well, let's try to make it:
 
 <p>
 
-<a href="https://github.com/LopyMine/PatPat/wiki/Home">
+<a href="https://github.com/LopyMine/My-Totem-Doll/wiki">
 <img style="vertical-align: left" src="https://github.com/user-attachments/assets/0ac36200-4e21-4b9b-83e3-de1935539b5f" width="345px" alt="Previous"/>
 </a>
 <img style="vertical-align: left" src="https://github.com/user-attachments/assets/56794abc-206a-4127-9f97-8850473170cf" width="10px"/>
 
-<a href="https://github.com/LopyMine/PatPat/wiki/Creating-Animation-Texture">
+<a href="https://github.com/LopyMine/My-Totem-Doll/wiki/Creating-Resource-Pack">
 <img style="vertical-align: left" src="https://github.com/user-attachments/assets/a5c1751a-cb18-4593-bb2c-e2d740817377" width="345px" alt="Next"/>
 </a>
 
