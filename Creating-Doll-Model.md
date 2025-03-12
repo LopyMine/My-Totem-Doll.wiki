@@ -39,9 +39,36 @@ It's simple here, if you want to have rotations **without** limits (Java Block/I
 
 ## Creating Model
 
+Once you select the model format, you will be presented with the model settings window. Here you:
+1) Should change the texture size to 64x64
+2) (Optional) change the UV mode
+
+Other is not important here and idk how it works...
+
+![image](https://github.com/user-attachments/assets/5108a59b-43b7-4e76-8601-1e580e94b09c)
+
 Well, now you can start creating your model!
 
-![image](https://github.com/user-attachments/assets/b152f531-2f6e-4420-90ba-9c9ef065cad3)
+![image](https://github.com/user-attachments/assets/d0d50bf5-c338-4e22-8488-991d28c4f825)
+
+---
+
+## About Textures
+
+### Dynamic Textures | Player Skin Textures
+You can use any textures on your cubes, My Totem Doll will eventually ignore them and apply the players' skins instead.
+
+![image](https://github.com/user-attachments/assets/2e24571f-5c3e-4f6b-b4a7-4daab3b0cd08)
+
+### Static Textures | Persistent Textures From Files
+You can also use static textures that will be used instead of player skins. This works a little tricky.
+
+To do this, you need to:
+1) Put your cubes in a group.
+2) Rename the group to the name of the texture.
+3) Save texture in the same folder with the model.
+
+![image](https://github.com/user-attachments/assets/98d6c3f8-df3e-4b8e-94de-f25ffdf1a092)
 
 ---
 
