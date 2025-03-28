@@ -8,7 +8,7 @@ There are many guides on the Internet on how to work with it. Here we will talk 
 
 For now you can create your model only in two formats:
 1) `Java Block/Item`
-2) Free Rotation Item
+2) `Free Rotation Item`
 
 Here's their difference:
 |              ‎‎‎‎‎‎‎‎   | Java Block/Item | Free Rotation                                     |
