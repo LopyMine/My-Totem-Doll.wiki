@@ -14,7 +14,7 @@ Here's their difference:
 |              ‎‎‎‎‎‎‎‎   | Java Block/Item | Free Rotation                                     |
 | --------------- | ------------------ | ---------------------------------------------- |
 | Standard        | Yes ✅             | No, provided by plugin `Free Rotation` ❌     |
-| Rotation Limits | Yes ✅             | No ❌                                         |
+| Rotation Limits | Has ❌             | Hasn't ✅                                     |
 
 ***If the future there will be available GeckoLib models too...***
 
