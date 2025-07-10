@@ -11,10 +11,9 @@ For now you can create your model only in two formats:
 2) `Free Rotation Item`
 
 Here's their difference:
-|              ‎‎‎‎‎‎‎‎   | Java Block/Item | Free Rotation                                     |
+|              ‎‎‎‎‎‎‎‎   | Java Block/Item    | Free Rotation Item (Plugin)                    |
 | --------------- | ------------------ | ---------------------------------------------- |
-| Standard        | Yes ✅             | No, provided by plugin `Free Rotation` ❌     |
-| Rotation Limits | Has ❌             | Hasn't ✅                                     |
+| Rotation Limits | Yes                | No                                             |
 
 ***If the future there will be available GeckoLib models too...***
 
